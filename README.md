@@ -1,42 +1,42 @@
-# Hey, I'm Arpan Aakhare 👋
+# Hey, I'm Arpan Aakhare
 
 ### Computer Engineering Student | MERN Stack Developer | Aspiring Software Development Engineer
 
 I'm a Computer Engineering student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE)**, passionate about building scalable applications, solving problems and exploring emerging technologies.
 
-- 💻 Currently focusing on **MERN Stack and Data Structures & Algorithms**
-- 🌱 Learning MongoDB, Express.js, React.js and Node.js
-- 🤖 Interested in AI-powered applications and intelligent systems
-- 🏆 2× Hackathon Runner-Up
-- 👨‍💼 Secretary at ACES
+- Currently focusing on **MERN Stack and Data Structures & Algorithms**
+- Learning MongoDB, Express.js, React.js and Node.js
+- Interested in AI-powered applications and intelligent systems
+- 2× Hackathon Runner-Up
+- Secretary at ACES
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
-Java · JavaScript · Python · SQL
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,js,python&theme=dark](https://skillicons.dev/icons?i=java,js,python\&theme=dark)" alt="Java, JavaScript, Python" /> \</p>
 
 **Frontend**
 
-HTML5 · CSS3 · React.js · Tailwind CSS
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind\&theme=dark)" alt="HTML, CSS, React, Tailwind CSS" /> \</p>
 
 **Backend**
 
-Node.js · Express.js · FastAPI · REST APIs
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi\&theme=dark)" alt="Node.js, Express.js, FastAPI" /> \</p>
 
 **Databases**
 
-MongoDB · MySQL · Firebase
+\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,firebase\&theme=dark)" alt="MongoDB, MySQL, Firebase" /> \</p>
 
-**Tools & Platforms**
+**Cloud & Tools**
 
-Git · GitHub · VS Code · Postman · Docker · Vercel
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,git,github,vscode,postman,docker,vercel&theme=dark](https://skillicons.dev/icons?i=aws,git,github,vscode,postman,docker,vercel\&theme=dark)" alt="AWS, Git, GitHub, VS Code, Postman, Docker, Vercel" /> \</p>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. AAWO — Adaptive AI Workflow Orchestration
 
@@ -88,14 +88,14 @@ An interactive web-based simulator for understanding sliding-window communicatio
 
 ---
 
-## 💻 Coding Profiles
+## Coding Profiles
 
 - [LeetCode](https://leetcode.com/u/arpan_aakhare/)
 - [CodeChef](https://www.codechef.com/users/arpan_aakhare)
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/arpan-aakhare/)
 - [Portfolio](https://portfolio-two-dun-27.vercel.app/)
