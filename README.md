@@ -24,40 +24,63 @@ const arpan = {
 | :--- | :--- | :--- |
 | **Languages** | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-B7950B?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![DSA](https://img.shields.io/badge/DSA-B7791F?style=flat-square&logo=leetcode&logoColor=white) |
 | **Frontend** | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white) | ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | — |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) | |
+| **Cloud & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
 
-## `> sde --journey`
+## My SDE Journey
 
-```mermaid
-flowchart LR
-  A["Foundations<br/>Java · JavaScript · Python"] --> B["Full-Stack Builds<br/>React · Node · FastAPI · Spring Boot"]
-  B --> C["AI Projects<br/>LLM APIs · Gemini · RAG"]
-  C --> D["Now<br/>MERN + DSA"]
-  D --> E["Goal<br/>Software Development Engineer"]
-  style D fill:#10B981,stroke:#064E3B,color:#ffffff
-```
+I'm continuously working towards becoming a Software Development Engineer by strengthening my problem-solving skills, learning full-stack development and building real-world projects.
+
+| Area | Current Focus | Status |
+|---|---|---|
+| Programming | Java, JavaScript, Python | Learning & Practicing |
+| Data Structures & Algorithms | Arrays, Strings, Searching, Sorting, Recursion, Trees | Practicing |
+| Frontend Development | HTML, CSS, JavaScript, React.js | Learning & Building |
+| Backend Development | Node.js, Express.js, REST APIs | Learning |
+| Database Management | MongoDB, MySQL, Firebase | Learning & Practicing |
+| Cloud & Deployment | AWS, Vercel | Exploring |
+| Development Tools | Git, GitHub, VS Code, Postman | Practicing |
+| Problem Solving | LeetCode, CodeChef | Consistent Practice |
+
+### Current Goals
+
+- Build strong foundations in Data Structures & Algorithms.
+- Develop full-stack applications using the MERN stack.
+- Understand backend architecture, APIs and database design.
+- Gain practical experience with AWS and cloud deployment.
+- Improve problem-solving and technical interview skills.
+- Prepare for Software Development Engineer internships and placements.
 
 ## `> ls ./projects`
 
-### 🤖 AI Applications
-- [**AAWO**](https://github.com/ArpanAakhare-collab/AAWO): workflow orchestration with model routing, prompt optimization, semantic caching and collaboration
-- [**MedAssist AI**](https://github.com/ArpanAakhare-collab/MedAssist-AI): healthcare assistant for medical information, built with React, FastAPI, Gemini and RAG
+- 🤖 [**AAWO**](https://github.com/ArpanAakhare-collab/AAWO): workflow orchestration with model routing, prompt optimization, semantic caching and collaboration
+- 🏥 [**MedAssist AI**](https://github.com/ArpanAakhare-collab/MedAssist-AI): healthcare assistant for medical information, built with React, FastAPI, Gemini and RAG
+- 🔐 [**CareKey**](https://github.com/ArpanAakhare-collab/CareKey): SecureQR health platform with records, appointments and an AI assistant
+- 📈 [**GridCast**](https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project): electricity demand forecasting with moving averages and ARIMA
 
-### 🌐 Full-Stack & Web
-- [**CareKey**](https://github.com/ArpanAakhare-collab/CareKey): SecureQR health platform with records, appointments and an AI assistant
-- [**Sliding Window Simulator**](https://github.com/ArpanAakhare-collab/Sliding-Window-Protocol-Simulator): interactive view of sliding-window protocols
+<details>
+<summary><b>📂 Other Repositories</b> (click to expand)</summary>
+<br />
 
-### 📈 Data & ML
-- [**GridCast**](https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project): electricity demand forecasting with moving averages and ARIMA
 - [**Customer Churn Prediction**](https://github.com/ArpanAakhare-collab/Customer-Churn-Prediction-System): churn classification with Scikit-learn and Streamlit
+- [**Sliding Window Simulator**](https://github.com/ArpanAakhare-collab/Sliding-Window-Protocol-Simulator): interactive view of sliding-window protocols
+- [**Browse all repositories →**](https://github.com/ArpanAakhare-collab?tab=repositories)
+
+</details>
 
 ## `> git stats`
 
 <p align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArpanAakhare-collab&theme=github_dark" alt="GitHub stats" />
-  <img height="180" src="https://streak-stats.demolab.com?user=ArpanAakhare-collab&theme=dark&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981" alt="GitHub streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ArpanAakhare-collab&theme=github_dark" alt="Contribution overview" />
+</p>
+<p align="center">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArpanAakhare-collab&theme=github_dark" alt="GitHub stats" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArpanAakhare-collab&theme=github_dark" alt="Repositories per language" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ArpanAakhare-collab&theme=github_dark&utcOffset=5.5" alt="Most productive hours" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ArpanAakhare-collab&theme=dark&hide_border=true&ring=10B981&fire=10B981&currStreakLabel=10B981" alt="GitHub streak" />
 </p>
 
 <h2 align="center">📬 Contact Me</h2>
