@@ -24,28 +24,28 @@ const arpan = {
   <tr><th width="18%">Area</th><th width="46%">✅ Learned</th><th width="36%">🔭 Now Exploring</th></tr>
   <tr>
     <td><b>Languages</b></td>
-    <td><img height="32" src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img height="32" src="https://img.shields.io/badge/JavaScript-B7950B?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" /> <img height="32" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></td>
-    <td><img height="32" src="https://img.shields.io/badge/DSA-B7791F?style=for-the-badge&logo=leetcode&logoColor=white" alt="DSA" /></td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/java/java-original.svg" alt="Java" title="Java" />&nbsp;<sub><b>Java</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" />&nbsp;<sub><b>JavaScript</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python" title="Python" />&nbsp;<sub><b>Python</b></sub>&nbsp;&nbsp;&nbsp;</td>
+    <td><b>🧩&nbsp;DSA</b>&nbsp;&nbsp;&nbsp;</td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td><img height="32" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /> <img height="32" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" /> <img height="32" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /></td>
-    <td><img height="32" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white" alt="React" /> <img height="32" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/html5/html5-original.svg" alt="HTML" title="HTML" />&nbsp;<sub><b>HTML</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/css3/css3-original.svg" alt="CSS" title="CSS" />&nbsp;<sub><b>CSS</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;<sub><b>Tailwind&nbsp;CSS</b></sub>&nbsp;&nbsp;&nbsp;</td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" alt="React" title="React" />&nbsp;<sub><b>React</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/angular/angular-original.svg" alt="Angular" title="Angular" />&nbsp;<sub><b>Angular</b></sub>&nbsp;&nbsp;&nbsp;</td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td><img height="32" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /></td>
-    <td><img height="32" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img height="32" src="https://img.shields.io/badge/Express-333333?style=for-the-badge&logo=express&logoColor=white" alt="Express" /></td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" />&nbsp;<sub><b>FastAPI</b></sub>&nbsp;&nbsp;&nbsp;</td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" />&nbsp;<sub><b>Node.js</b></sub>&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/white" /><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/express/express-original.svg" alt="Express" title="Express" /></picture>&nbsp;<sub><b>Express</b></sub>&nbsp;&nbsp;&nbsp;</td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
-    <td><img height="32" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img height="32" src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" /></td>
-    <td><img height="32" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img height="32" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /> <img height="32" src="https://img.shields.io/badge/Vector%20DB-6D28D9?style=for-the-badge" alt="Vector DB" /></td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" />&nbsp;<sub><b>MySQL</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" />&nbsp;<sub><b>Firebase</b></sub>&nbsp;&nbsp;&nbsp;</td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" />&nbsp;<sub><b>PostgreSQL</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/redis/redis-original.svg" alt="Redis" title="Redis" />&nbsp;<sub><b>Redis</b></sub>&nbsp;&nbsp;&nbsp; <b>🗄️&nbsp;Vector DB</b>&nbsp;&nbsp;&nbsp;</td>
   </tr>
   <tr>
     <td><b>Cloud & Tools</b></td>
-    <td><img height="32" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img height="32" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img height="32" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /> <img height="32" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /></td>
-    <td><img height="32" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" /> <img height="32" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git" title="Git" />&nbsp;<sub><b>Git</b></sub>&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" /></picture>&nbsp;<sub><b>GitHub</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postman/postman-original.svg" alt="Postman" title="Postman" />&nbsp;<sub><b>Postman</b></sub>&nbsp;&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/white" /><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" /></picture>&nbsp;<sub><b>Vercel</b></sub>&nbsp;&nbsp;&nbsp;</td>
+    <td><img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" />&nbsp;<sub><b>AWS</b></sub>&nbsp;&nbsp;&nbsp; <img height="36" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" />&nbsp;<sub><b>Docker</b></sub>&nbsp;&nbsp;&nbsp;</td>
   </tr>
 </table>
 
@@ -78,44 +78,14 @@ I'm continuously working towards becoming a Software Development Engineer by str
 
 ## `> ls ./projects`
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h1>🤖</h1>
-      <h3>AAWO</h3>
-      <sub><b>AI ORCHESTRATION</b></sub>
-      <p>Workflow orchestration with model routing, prompt optimization, semantic caching and collaboration.</p>
-      <p><kbd>React</kbd> <kbd>FastAPI</kbd> <kbd>PostgreSQL</kbd> <kbd>Redis</kbd></p>
-      <a href="https://github.com/ArpanAakhare-collab/AAWO"><img src="https://img.shields.io/badge/View%20Code%20%E2%86%92-10B981?style=for-the-badge" alt="View AAWO code" /></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h1>🏥</h1>
-      <h3>MedAssist AI</h3>
-      <sub><b>AI HEALTHCARE</b></sub>
-      <p>Healthcare assistant for medical information and health-related interactions.</p>
-      <p><kbd>React</kbd> <kbd>FastAPI</kbd> <kbd>Gemini</kbd> <kbd>RAG</kbd></p>
-      <a href="https://github.com/ArpanAakhare-collab/MedAssist-AI"><img src="https://img.shields.io/badge/View%20Code%20%E2%86%92-10B981?style=for-the-badge" alt="View MedAssist AI code" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h1>🔐</h1>
-      <h3>CareKey</h3>
-      <sub><b>HEALTH PLATFORM</b></sub>
-      <p>SecureQR health platform with medical records, appointments and an AI assistant.</p>
-      <p><kbd>React</kbd> <kbd>Java</kbd> <kbd>Firebase</kbd> <kbd>Gemini</kbd></p>
-      <a href="https://github.com/ArpanAakhare-collab/CareKey"><img src="https://img.shields.io/badge/View%20Code%20%E2%86%92-10B981?style=for-the-badge" alt="View CareKey code" /></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h1>📈</h1>
-      <h3>GridCast</h3>
-      <sub><b>DATA ANALYTICS</b></sub>
-      <p>Electricity demand forecasting with moving averages, ARIMA and model evaluation.</p>
-      <p><kbd>Python</kbd> <kbd>Streamlit</kbd> <kbd>Pandas</kbd> <kbd>ARIMA</kbd></p>
-      <a href="https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project"><img src="https://img.shields.io/badge/View%20Code%20%E2%86%92-10B981?style=for-the-badge" alt="View GridCast code" /></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ArpanAakhare-collab/AAWO"><img width="49%" src="./assets/aawo.svg" alt="AAWO: Workflow orchestration with model routing, prompt optimization, semantic caching and collaboration." /></a>
+  <a href="https://github.com/ArpanAakhare-collab/MedAssist-AI"><img width="49%" src="./assets/medassist.svg" alt="MedAssist AI: Healthcare assistant for medical information and health-related interactions." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ArpanAakhare-collab/CareKey"><img width="49%" src="./assets/carekey.svg" alt="CareKey: SecureQR health platform with medical records, appointments and an AI assistant." /></a>
+  <a href="https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project"><img width="49%" src="./assets/gridcast.svg" alt="GridCast: Electricity demand forecasting with moving averages, ARIMA and model evaluation." /></a>
+</p>
 
 <details>
 <summary><b>📂 Other Repositories</b> (click to expand)</summary>
