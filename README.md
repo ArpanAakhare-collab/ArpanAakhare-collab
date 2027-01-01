@@ -81,7 +81,7 @@ I'm continuously working towards becoming a Software Development Engineer by str
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ArpanAakhare-collab/AAWO"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:8B5CF6,100:06B6D4&height=110&text=AAWO&fontSize=46&fontColor=ffffff" alt="AAWO" /></a>
+      <a href="https://github.com/ArpanAakhare-collab/AAWO"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1F2937&height=110&text=AAWO&fontSize=46&fontColor=ffffff" alt="AAWO" /></a>
       <p align="center"><b>🤖 AI Orchestration</b></p>
       <p align="center">One workspace that routes each task to a suitable model and reuses cached answers.</p>
       <p>
@@ -89,11 +89,11 @@ I'm continuously working towards becoming a Software Development Engineer by str
       ▹ Prompt optimization &amp; semantic caching<br />
       ▹ Multi-member collaboration
       </p>
-      <p align="center"><img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /></p>
-      <p align="center"><a href="https://github.com/ArpanAakhare-collab/AAWO"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore AAWO" /></a></p>
+      <p align="center"><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code></p>
+      <p align="center"><a href="https://github.com/ArpanAakhare-collab/AAWO"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-374151?style=for-the-badge&logo=github&logoColor=white" alt="Explore AAWO" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ArpanAakhare-collab/MedAssist-AI"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:10B981,100:06B6D4&height=110&text=MedAssist%20AI&fontSize=46&fontColor=ffffff" alt="MedAssist AI" /></a>
+      <a href="https://github.com/ArpanAakhare-collab/MedAssist-AI"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1F2937&height=110&text=MedAssist%20AI&fontSize=46&fontColor=ffffff" alt="MedAssist AI" /></a>
       <p align="center"><b>🏥 AI Healthcare</b></p>
       <p align="center">An AI assistant for working with health information.</p>
       <p>
@@ -101,13 +101,13 @@ I'm continuously working towards becoming a Software Development Engineer by str
       ▹ Health-related interactions<br />
       ▹ Retrieval-augmented answers
       </p>
-      <p align="center"><img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Gemini-7C3AED?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="RAG" /></p>
-      <p align="center"><a href="https://github.com/ArpanAakhare-collab/MedAssist-AI"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore MedAssist AI" /></a></p>
+      <p align="center"><code>React</code> <code>FastAPI</code> <code>Gemini</code> <code>RAG</code></p>
+      <p align="center"><a href="https://github.com/ArpanAakhare-collab/MedAssist-AI"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-374151?style=for-the-badge&logo=github&logoColor=white" alt="Explore MedAssist AI" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ArpanAakhare-collab/CareKey"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:F59E0B,100:EC4899&height=110&text=CareKey&fontSize=46&fontColor=ffffff" alt="CareKey" /></a>
+      <a href="https://github.com/ArpanAakhare-collab/CareKey"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1F2937&height=110&text=CareKey&fontSize=46&fontColor=ffffff" alt="CareKey" /></a>
       <p align="center"><b>🔐 SecureQR Health</b></p>
       <p align="center">A healthcare management platform with secure access.</p>
       <p>
@@ -115,11 +115,11 @@ I'm continuously working towards becoming a Software Development Engineer by str
       ▹ Appointment management<br />
       ▹ AI health assistant
       </p>
-      <p align="center"><img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/Gemini-7C3AED?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" /></p>
-      <p align="center"><a href="https://github.com/ArpanAakhare-collab/CareKey"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore CareKey" /></a></p>
+      <p align="center"><code>React</code> <code>Java</code> <code>Firebase</code> <code>Gemini</code></p>
+      <p align="center"><a href="https://github.com/ArpanAakhare-collab/CareKey"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-374151?style=for-the-badge&logo=github&logoColor=white" alt="Explore CareKey" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:3B82F6,100:10B981&height=110&text=GridCast&fontSize=46&fontColor=ffffff" alt="GridCast" /></a>
+      <a href="https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project"><img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=1F2937&height=110&text=GridCast&fontSize=46&fontColor=ffffff" alt="GridCast" /></a>
       <p align="center"><b>📈 Data Analytics</b></p>
       <p align="center">Analyses electricity consumption and forecasts demand.</p>
       <p>
@@ -127,8 +127,8 @@ I'm continuously working towards becoming a Software Development Engineer by str
       ▹ Moving averages &amp; ARIMA<br />
       ▹ Model evaluation
       </p>
-      <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/ARIMA-475569?style=flat-square" alt="ARIMA" /></p>
-      <p align="center"><a href="https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GridCast" /></a></p>
+      <p align="center"><code>Python</code> <code>Streamlit</code> <code>Pandas</code> <code>ARIMA</code></p>
+      <p align="center"><a href="https://github.com/ArpanAakhare-collab/GridCast-DMA-Mini-Project"><img src="https://img.shields.io/badge/Explore%20Repository%20%E2%86%92-374151?style=for-the-badge&logo=github&logoColor=white" alt="Explore GridCast" /></a></p>
     </td>
   </tr>
 </table>
